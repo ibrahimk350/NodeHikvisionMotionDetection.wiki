@@ -1,0 +1,3 @@
+This section will guide you through installing the monitor script so you can receive notifications if the service is down.
+
+1. ...
