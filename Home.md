@@ -6,8 +6,8 @@ Please follow this step-by-step process of how to configure your ZoneMinder alon
 1. [Hikvision camera setup](https://github.com/ibrahimk350/NodeHikvisionMotionDetection/wiki/Hikvision-camera-setup)
 2. [ZoneMinder monitor setup](https://github.com/ibrahimk350/NodeHikvisionMotionDetection/wiki/ZoneMinder-monitor-setup)
 3. [Cloning project on the server](https://github.com/ibrahimk350/NodeHikvisionMotionDetection/wiki/Cloning-project-on-the-server)
-4. Configs setup
-5. Generating the Nodejs files
-6. Creating the service file in Ubuntu
-7. Installing the monitor service script in Ubuntu
-8. Questions/Issues
+4. [Configs setup](https://github.com/ibrahimk350/NodeHikvisionMotionDetection/wiki/Configs-setup)
+5. [Generating the Nodejs files]()
+6. [Creating the service file in Ubuntu]()
+7. [Installing the monitor service script in Ubuntu]()
+8. [Questions/Issues](https://github.com/ibrahimk350/NodeHikvisionMotionDetection/issues)
