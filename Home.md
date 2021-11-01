@@ -3,8 +3,8 @@
 ***
 Please follow this step-by-step process of how to configure your ZoneMinder along with your Hikvision Camera
 
-1. Zoneminder monitor setup
-2. Hikvision camera setup
+1. Hikvision camera setup
+3. Zoneminder monitor setup
 3. Cloning project on the server
 4. Configs setup
 5. Generating the Nodejs files
