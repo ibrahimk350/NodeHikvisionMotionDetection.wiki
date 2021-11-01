@@ -1,0 +1,3 @@
+This section will guide you through generating the js files which are required for this project.
+
+1. ...
