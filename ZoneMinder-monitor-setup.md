@@ -1,6 +1,7 @@
 This section will guide you through setting up your ZoneMinder monitor.
 
 1. Log in to your ZoneMinder instance using the assigned IP: `http://{YOUR_ZONEMINDER_IP}/zm/index.php`
+2. Add a new monitor or modify your existing monitor with the following settings below:
 
 ### General Tab
 - Set `Source Type` to `Ffmpeg`
