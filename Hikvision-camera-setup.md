@@ -17,6 +17,7 @@ This section will guide you through setting up your Hikvision Camera.
 9. Set `Area` to `1`
 10. Set `Sensitivity` to `90`
 11. Set `Percentage` to `0`
+_Note: Do not forget to set the motion detection zone by drawing the square._
 
 ![2](https://user-images.githubusercontent.com/25355039/139869007-83454de4-5617-4657-8056-4643e8fcc410.png)
 
