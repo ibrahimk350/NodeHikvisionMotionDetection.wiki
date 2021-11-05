@@ -21,3 +21,6 @@ Environment=NODE_ENV=production
 WantedBy=multi-user.target
 ```
 4. Make sure to replace `{PATH_TO_NodeHikVisionMotionDetection_Directory}` with the actual directory path of the project.
+5. Save the file
+6. Run `systemctl start hikvision-motion-detection.service` to start the service
+7. Run `systemctl enable hikvision-motion-detection.service` to automatically start the service at start up
